@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Brew | Kolkata</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <button onclick="topFunction()" id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <nav>
+        <div class="logo"><i class="fas fa-mug-hot"></i> Bean&Brew</div>
+        <ul class="nav-links">
+            <li><a href="#home" onclick="closeMenu()">Home</a></li>
+            <li><a href="#menu" onclick="closeMenu()">Menu</a></li>
+            <li><a href="#reviews" onclick="closeMenu()">Reviews</a></li>
+            <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <button class="theme-switch" onclick="toggleTheme()"><i class="fas fa-moon"></i></button>
+            <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <h1>Roasting Since 1982</h1>
+        <p>Ethically sourced. Expertly brewed. Now in Kolkata.</p>
+        <a href="#menu" class="cta-button">View Menu</a>
+    </header>
+
+    <section id="menu" class="section">
+        <div class="section-header">
+            <h2>Our Menu</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="filter-container">
+            <button class="filter-btn active" onclick="filterSelection('all')">All</button>
+            <button class="filter-btn" onclick="filterSelection('hot')">Hot Coffee</button>
+            <button class="filter-btn" onclick="filterSelection('cold')">Cold Brew</button>
+            <button class="filter-btn" onclick="filterSelection('snack')">Snacks</button>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-item hot show">
+                <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Espresso">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Double Espresso</span>
+                        <span class="menu-price">₹180</span>
+                    </div>
+                    <span class="menu-desc">Strong, dark roast.</span>
+                </div>
+            </div>
+
+            <div class="menu-item hot show">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Latte">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Hazelnut Latte</span>
+                        <span class="menu-price">₹220</span></div>
+                    <span class="menu-desc">Steamed oat milk & syrup.</span>
+                </div>
+            </div>
+
+            <div class="menu-item hot show">
+                <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Cappuccino">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Classic Cappuccino</span>
+                        <span class="menu-price">₹200</span></div>
+                    <span class="menu-desc">Equal parts espresso & foam.</span>
+                </div>
+            </div>
+        
+<div class="menu-item hot show">
+                <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Mocha">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Dark Mocha</span>
+                        <span class="menu-price">₹230</span>
+                    </div>
+                    <span class="menu-desc">Espresso with Belgian chocolate.</span>
+                </div>
+            </div>
+
+            <div class="menu-item hot show">
+                <img src="https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Chai">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Masala Chai Latte</span>
+                        <span class="menu-price">₹150</span></div>
+                    <span class="menu-desc">Traditional spices with milk.</span>
+                </div>
+            </div>
+
+            <div class="menu-item hot show">
+                <img src="https://images.unsplash.com/photo-1567357502214-dd13f3512e71?auto=format&fit=crop&w=500&q=80"
+                    class="menu-img" alt="Affogato">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Italian Affogato</span>
+                        <span class="menu-price">₹240</span>
+                    </div>
+                    <span class="menu-desc">Espresso over vanilla ice cream.</span>
+                </div>
+
+            </div>
+
+            <div class="menu-item cold show">
+                <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Cold Brew">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Kyoto Cold Brew</span>
+                        <span class="menu-price">₹250</span>
+                    </div>
+                    <span class="menu-desc">12-hour slow drip.</span>
+                </div>
+            </div>
+
+            <div class="menu-item cold show">
+                <img src="https://images.unsplash.com/photo-1517959105821-eaf2591984ca?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Iced Coffee">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Iced Americano</span>
+                        <span class="menu-price">₹210</span>
+                    </div>
+                    <span class="menu-desc">Espresso over ice & water.</span>
+                </div>
+            </div>
+
+            <div class="menu-item cold show">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=500&q=80"
+                    class="menu-img" alt="Frappe">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Caramel Frappe</span>
+                        <span class="menu-price">₹280</span>
+                    </div>
+                    <span class="menu-desc">Blended ice with caramel drizzle.</span>
+                </div>
+            </div>
+
+            <div class="menu-item snack show">
+                <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Croissant">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Almond Croissant</span>
+                        <span class="menu-price">₹190</span>
+                    </div>
+                    <span class="menu-desc">Freshly baked butter pastry.</span>
+                </div>
+            </div>
+
+<div class="menu-item snack show">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Cake">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Berry Cheesecake</span>
+                        <span class="menu-price">₹260</span>
+                    </div>
+                    <span class="menu-desc">Classic style with compote.</span>
+                </div>
+            </div>
+
+            <div class="menu-item snack show">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&w=400&q=80"
+                    class="menu-img" alt="Cookie">
+                <div class="menu-details">
+                    <div class="menu-header-row">
+                        <span class="menu-title">Choco-Chip Cookie</span>
+                        <span class="menu-price">₹120</span>
+                    </div>
+                    <span class="menu-desc">Warm, gooey, and large.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="section" style="background: var(--bg-nav);">
+        <div class="section-header">
+            <h2>Customer Reviews</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=200&q=80"
+                    class="customer-img" alt="Ananya">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="quote">"Finally a good cold brew spot in Park Street! The ambiance is lovely for evening
+                    chats."</p>
+                <div class="customer-name">Ananya Roy</div>
+            </div>
+            <div class="testimonial-card">
+                <img src="https://images.unsplash.com/photo-1628157588553-5eeea00af15c?auto=format&fit=crop&w=200&q=80"
+                    class="customer-img" alt="Priya">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                <p class="quote">"Their Masala Chai Latte is surprisingly authentic. A must-visit for students!"</p>
+                <div class="customer-name">Priya Das</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="section-header">
+            <h2>Gallery</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal(this)"><img
+                    src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+                    alt="Cafe"></div>
+            <div class="gallery-item" onclick="openModal(this)"><img
+                    src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80"
+                    alt="Cafe"></div>
+            <div class="gallery-item" onclick="openModal(this)"><img
+                    src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=80"
+                    alt="Cafe"></div>
+            <div class="gallery-item" onclick="openModal(this)"><img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+                    alt="Cafe"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <div class="divider"></div>
+        </div>
+
+<div class="contact-card">
+            <div class="contact-info">
+                <h3>Visit Us</h3>
+                <p>We are located in the heart of Kolkata.</p>
+                <div class="contact-detail"><i class="fas fa-map-marker-alt"></i><span>23 Park Street, Kolkata, WB
+                        700016</span></div>
+                <div class="contact-detail"><i class="fas fa-envelope"></i><a
+                        href="mailto:beanandbrew@gmail.com">beanandbrew@gmail.com</a></div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.710404419791!2d88.35106931495923!3d22.55251898519286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02771160d77c27%3A0x6a057288677c617a!2sPark%20St%2C%20Kolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1645000000000!5m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form action="https://api.web3forms.com/submit" method="POST" id="bookingForm">
+                    <input type="hidden" name="access_key" value="995145f7-1f7c-4e61-aa78-af6544d452ff">
+                    <div class="input-group"><label>Name</label><input type="text" name="name" placeholder="Your Name"
+                            required></div>
+                    <div class="input-group"><label>Email</label><input type="email" name="email"
+                            placeholder="Your Email" required></div>
+                    <div class="input-group"><label>Message</label><textarea name="message" rows="3"
+                            placeholder="How can we help you?" required></textarea></div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: #111; color: white; text-align: center; padding: 2rem;">
+        <p> &copy; Pooja 2025 Handcrafted with <i class="fas fa-heart" style="color:red;"></i></p>
+    </footer>
+
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="img01">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
